@@ -1,5 +1,5 @@
 ifdef::env-github[]
-:imagesdir: https://github.com/geostandardsch/rezepte/wiki/images
+:imagesdir: https://github.com/geostandards-ch/ili2db_ilivalidator_de/wiki/images
 endif::[]
 
 Dieses Kapitel beschreibt das Schema-Import Tool von ili2db. Dieses Tool wird hauptsächlich verwendet, um ein INTERLIS Schema in eine Datenbank zu importieren.
