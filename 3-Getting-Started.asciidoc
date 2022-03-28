@@ -1,5 +1,5 @@
 ifdef::env-github[]
-:imagesdir: https://github.com/geostandardsch/rezepte/wiki/images
+:imagesdir: https://github.com/geostandards-ch/ili2db_ilivalidator_de/wiki/images
 endif::[]
 
 == Technische Voraussetzungen
@@ -23,7 +23,7 @@ NOTE: _ili2fgdb_ ist unter Linux/MacOS nicht lauffähig.
 
 Das gewünschte Tool (_ili2pg_, _ili2fgdb_, oder _ili2gpkg_) kann von der folgenden INTERLIS Webpage heruntergeladen werden: https://www.interlis.ch/downloads/ili2db. Auf dieser Seite werden stets die neusten Versionen der Tools bereitgestellt.
 
-image::4_getting_started-extractili2db.png[]
+image::4_getting_started-ili2dbwebsite.png[]
 
 Nach dem Download muss das Tool in einen gewünschten Ordner entpackt werden. Danach ist das Tools bereits einsatzfähig.
 
