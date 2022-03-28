@@ -264,7 +264,7 @@ image::Image-191021-095342.852.png[]
 
 Die CHBase-Modellierungsbausteine ermöglichen es, Attribute als _multilingual_, also in mehreren Sprachen zu definieren.
 
-Im folgenden Beispiel wird das Werkzeug _ili2gpkg_ standardmässig (ohne besondere Einstellungen) auf dem INTERLIS Level 2 Modell (siehe https://github.com/geostandardsch/rezepte/wiki/4-Testdatens%C3%A4tze[Kapitel 4]) verwendet, das ein Attribut _multilingual_ enthält.
+Im folgenden Beispiel wird das Werkzeug _ili2gpkg_ standardmässig (ohne besondere Einstellungen) auf dem INTERLIS Level 2 Modell (siehe https://github.com/geostandards-ch/ili2db_ilivalidator_de/wiki/4-Testdatens%C3%A4tze[Kapitel 4]) verwendet, das ein Attribut _multilingual_ enthält.
 
 Das INTERLIS-Glossar kann hilfreich sein, um bestimmte Begriffe zu erklären.:
 
@@ -394,7 +394,7 @@ image::schema_catalogue_2.PNG[]
 
 Die Klasse _TYP_Catalogue_ ist eine Erweiterung der Klasse _Item_, die aus dem Modell CH Basis _CatalogueObjects_V1_ stammt.
 
-Ausserdem fällt auf, dass das Attribut _Description_ vom Typ _multilingual_ ist (siehe Kapitel _Multilingual_).
+Ausserdem fällt auf, dass das Attribut _Description_ vom Typ _multilingual_ ist (siehe Kapitel https://github.com/geostandards-ch/ili2db_ilivalidator_de/wiki/6-ili2db-Schema-Import#multilingual[_Multilingual_]).
 |
 
 Standardmässig erstellt das ili2gpkg-Tool diese Elemente separat: zwei Tabellen _typ_catalogue_ und _typ_catref_ werden erstellt, um der INTERLIS-Modellierung zu entsprechen.
