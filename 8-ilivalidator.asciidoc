@@ -7,7 +7,15 @@ _ilivalidator_ ist ein Programm, das die Übereinstimmung von Daten im INTERLIS-
 Die Benutzeroberfläche des _ilivalidator_ ist anwenderfreundlich und gegenüber der Befehlszeilen-Schnittstelle vorzuziehen. Aus diesem Grund stützen wir unsere Dokumentation ausschliesslich auf das ilivalidator-GUI.
 
 == ilivalidator-GUI
-Um das INTERLIS Validator-GUI zu starten, doppelklicken Sie einfach auf die heruntergeladene .jar-Datei. Zum Beispiel "ilivalidator-1.11.12.jar". Folgendes Fenster erscheint:
+Um das INTERLIS Validator-GUI zu starten, doppelklicken Sie einfach auf die heruntergeladene .jar-Datei. Zum Beispiel "ilivalidator-1.11.12.jar".
+
+Um die GUI auf Deutsch zu haben, müssen Sie den folgenden Kommando verwenden:
+
+----
+java -Duser.language=de -jar ilivalidator-1.11.12.jar
+----
+
+Folgendes Fenster erscheint:
 
 image::ilivalidator_1_de.PNG[]
 
@@ -17,12 +25,12 @@ Auf der Benutzeroberfläche finden wir die folgenden Felder:
 |=========================================================
 |Feld |Erklärung
 
-|Data file|Die zu validierende .itf- oder .xtf-Datei
-|Scope of data complete|Hiermit wird angegeben, ob das Tool externe Referenzen finden soll.
-|Model names|Das oder die Modelle, die zur Validierung der Daten verwendet werden sollen. Wenn dieses Feld leer gelassen wird, sucht das Tool nach den angegebenen Modellen in der Datendatei. Es sucht: im selben Ordner, im Stammordner des Tools und online.
-|Log file|Falls gewünscht, kann ein Pfad angegeben werden, um eine Logdatei der Validierung zu erzeugen.
-|Xtflog file|Ähnlich wie oben, aber die Logdatei wird im INTERLIS-Format (.xtf) erstellt. Die Struktur dieser INTERLIS-Datei wird hier festgelegt: https://github.com/claeis/ilivalidator/blob/master/docs/ilivalidator.rst#modell-iliverrors
-|Configuration file|Es ist möglich, eine .ini-Konfigurationsdatei bereitzustellen, die angibt, welche Validierungen durchgeführt und welche ausgelassen werden sollen.
+|Datendatei|Die zu validierende .itf- oder .xtf-Datei
+|Datenumfang vollständig|Hiermit wird angegeben, ob das Tool externe Referenzen finden soll.
+|Modellnamen|Das oder die Modelle, die zur Validierung der Daten verwendet werden sollen. Wenn dieses Feld leer gelassen wird, sucht das Tool nach den angegebenen Modellen in der Datendatei. Es sucht: im selben Ordner, im Stammordner des Tools und online.
+|Log-Datei|Falls gewünscht, kann ein Pfad angegeben werden, um eine Logdatei der Validierung zu erzeugen.
+|Xtflog-Datei|Ähnlich wie oben, aber die Logdatei wird im INTERLIS-Format (.xtf) erstellt. Die Struktur dieser INTERLIS-Datei wird hier festgelegt: https://github.com/claeis/ilivalidator/blob/master/docs/ilivalidator.rst#modell-iliverrors
+|Konfigurationsdatei|Es ist möglich, eine .ini-Konfigurationsdatei bereitzustellen, die angibt, welche Validierungen durchgeführt und welche ausgelassen werden sollen.
 |Grosses weisses Fenster unten|In diesem Fenster werden das Log und das Ergebnis der Validierung angezeigt.
 |=========================================================
 
@@ -33,7 +41,7 @@ Im folgenden Beispiel möchten wir überprüfen, ob die Transfer-Datei _Auengebi
 
 image::ilivalidator_2_de.PNG[]
 
-Beachten Sie, dass das Feld _Model names_ leer gelassen wird, da unser Modell in der .xtf-Datei referenziert wird:
+Beachten Sie, dass das Feld _Modellnamen_ leer gelassen wird, da unser Modell in der .xtf-Datei referenziert wird:
 
 image::Image-221121-041514.921.png[]
 
@@ -41,7 +49,7 @@ Bitte beachten Sie auch, dass sich dieses Modell im selben Ordner wie unsere Tra
 
 image::Image-221121-041704.555.png[]
 
-Wir starten die Überprüfung mit einem Klick auf "Validate". Wir sehen, dass das Tool das Modell gefunden hat:
+Wir starten die Überprüfung mit einem Klick auf "validieren". Wir sehen, dass das Tool das Modell gefunden hat:
 
 image::Image-221121-041616.739.png[]
 
@@ -95,7 +103,7 @@ Wenn Fehler festgestellt werden, gibt das Log einige Details über ihre Gründe 
 
 == Log File
 
-Um eine Logdatei zu erzeugen, muss mindestens eines der Felder _Log file_ oder _Xtflog file_ ausgefüllt werden.
+Um eine Logdatei zu erzeugen, muss mindestens eines der Felder _Log-Datei_ oder _Xtflog-Datei_ ausgefüllt werden.
 
 image::ilivalidator_3_de.PNG[]
 
@@ -103,9 +111,9 @@ Die Logdateien sind nach Abschluss der Validierung im angegebenen Ordner verfüg
 
 image::ilivalidator_4_de.PNG[]
 
-== Scope of data
+== Datenumfang vollständig
 
-Wenn das Feld _Scope of data_ aktiviert ist, werden externe Referenzen berücksichtigt, die beispielsweise in einer xml-Datei gespeichert sind. Diese Datei muss vorhanden sein, sonst kann das Tool die Daten nicht validieren und es folgt eine entsprechende Fehlermeldung.
+Wenn das Feld _Datenumfang vollständig_ aktiviert ist, werden externe Referenzen berücksichtigt, die beispielsweise in einer xml-Datei gespeichert sind. Diese Datei muss vorhanden sein, sonst kann das Tool die Daten nicht validieren und es folgt eine entsprechende Fehlermeldung.
 
 image::ilivalidator_5_de.PNG[]
 
@@ -118,11 +126,11 @@ Optionen, die "(ITF)" enthalten, beziehen sich nur auf INTERLIS 1.
 
 Es gibt drei Optionen, die eine weniger intensive Prüfung ermöglichen:
 
-* Die aktivierte Option _no multiplicity checking_ ermöglicht es, Fehler bezüglich der Eindeutigkeit von IDs zu ignorieren.
-* Die aktivierte Option _No CONSTRAINTs checking_ bewirkt, dass die INTERLIS-Constraints des Modells nicht geprüft werden. Beispiel: der Wert von Attribut A muss im Bereich X liegen wenn Attribut B den Wert Y hat? 
-* Die aktivierte Option _No AREA topology checking_ verhindert die Überprüfung der Topologie von AREA-Geometrien.
+* Die aktivierte Option _Multiplizität nicht prüfen_ ermöglicht es, Fehler bezüglich der Eindeutigkeit von IDs zu ignorieren.
+* Die aktivierte Option _CONSTRAINTs nicht prüfen_ bewirkt, dass die INTERLIS-Constraints des Modells nicht geprüft werden. Beispiel: der Wert von Attribut A muss im Bereich X liegen wenn Attribut B den Wert Y hat? 
+* Die aktivierte Option _AREA-Topologie nicht prüfen_ verhindert die Überprüfung der Topologie von AREA-Geometrien.
 
 
-Die anderen sind komplex und würden den Rahmen dieser Dokumentation überschreiten. Für weitere Informationen sollte man sich an den Hersteller des Tools wenden.
+Die anderen sind komplex und würden den Rahmen dieser Dokumentation überschreiten. Für weitere Informationen sollte man sich an den Hersteller des Tools wenden:
 
 https://github.com/claeis/ilivalidator/blob/master/docs/ilivalidator.rst[ilivalidator-Dokumentation]
