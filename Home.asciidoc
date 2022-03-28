@@ -15,7 +15,7 @@ In den darauffolgenden Kapiteln werden die wichtigsten Anwendungsfällen des Wer
 
 Das Tool _ilivalidator_ wird ebenfalls dokumentiert welches dem Benutzer erlaubt, eine INTERLIS Transferdatei gemäss einem INTERLIS Model zu überprüfen.
 
-Unter den jeweiligen Subkapitels unter “Konkretes Beispiel” können die Tools anhand der Testbeispiele getestet werden.
+Unter den jeweiligen Subkapitels unter können durch Beispiele die Tools anhand der Testbeispiele getestet werden.
 
 INTERLIS-Begriffe und Definitionen können im offiziellen Glossar nachgeschlagen werden:
 
