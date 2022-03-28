@@ -120,7 +120,7 @@ Es gibt drei Optionen, die eine weniger intensive Prüfung ermöglichen:
 
 * Die aktivierte Option _no multiplicity checking_ ermöglicht es, Fehler bezüglich der Eindeutigkeit von IDs zu ignorieren.
 * Die aktivierte Option _No CONSTRAINTs checking_ bewirkt, dass die INTERLIS-Constraints des Modells nicht geprüft werden. Beispiel: der Wert von Attribut A muss im Bereich X liegen wenn Attribut B den Wert Y hat? 
-* Die aktivierte Option _No AREA topology checking_ verhindert die Überprüfung der Topologie von AREA-Geometrien
+* Die aktivierte Option _No AREA topology checking_ verhindert die Überprüfung der Topologie von AREA-Geometrien.
 
 
 Die anderen sind komplex und würden den Rahmen dieser Dokumentation überschreiten. Für weitere Informationen sollte man sich an den Hersteller des Tools wenden.
