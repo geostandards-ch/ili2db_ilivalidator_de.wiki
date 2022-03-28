@@ -151,6 +151,7 @@ image::Image-191021-095248.368.png[]
 Diese Tabellen werden mit Werten aus den Domänen gefüllt.
 
 Resulat im GPKG für DesignationType:
+
 image::Image-191021-095435.407.png[]
 
 |=========================================================
