@@ -1,5 +1,5 @@
 ifdef::env-github[]
-:imagesdir: https://github.com/geostandardsch/rezepte/wiki/images
+:imagesdir: https://github.com/geostandards-ch/ili2db_ilivalidator_de/wiki/images
 endif::[]
 
 Die INTERLIS Tools-Familie _ili2db_ und das Tool _ilivalidator_ wurden von der Firma Eisenhut Informatik AG entwickelt und als Open Source Tools zur Verfügung gestellt.
