@@ -1,5 +1,5 @@
 ifdef::env-github[]
-:imagesdir: https://github.com/geostandardsch/rezepte/wiki/images
+:imagesdir: https://github.com/geostandards-ch/ili2db_ilivalidator_de/wiki/images
 endif::[]
 
 Der Name _ili2db_ umfasst mehrere Tools, nämlich _ili2pg_, _ili2gpkg_ und _ili2fgdb_, die alle den Austausch zwischen dem INTERLIS-Format und verschiedenen bekannten Datenbanke ermöglichen. In diesem Kapitel werden gemeinsame Grundlagen für diese Werkzeuge _ili2pg_, _ili2gpkg_ und _ili2fgdb_ vorgestellt.
