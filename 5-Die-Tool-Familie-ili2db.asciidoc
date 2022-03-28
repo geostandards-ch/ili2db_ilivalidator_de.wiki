@@ -53,7 +53,7 @@ Im Folgenden ein einfaches Beispiel eines Tool-Aufrufes mit der Option -–schem
 ----
 java -jar ili2gpkg-4.6.0.jar --schemaimport <path/ilimodel.ili>
 ----
-Innerhalb des Schema-Importes gibt es unterschiedliche Optionen, wie beispielsweise die Neuerzeugung eines Datenbankschemas, die Indexierung von Geometrien oder die Definition, wie die Vererbungen erfolgen soll (siehe https://github.com/geostandardsch/rezepte/wiki/6-ili2db-Schema-Import[Kapitel 6]).
+Innerhalb des Schema-Importes gibt es unterschiedliche Optionen, wie beispielsweise die Neuerzeugung eines Datenbankschemas, die Indexierung von Geometrien oder die Definition, wie die Vererbungen erfolgen soll (siehe https://github.com/geostandards-ch/ili2db_ilivalidator_de/wiki/6-ili2db-Schema-Import[Kapitel 6]).
 
 === Daten Import
 
