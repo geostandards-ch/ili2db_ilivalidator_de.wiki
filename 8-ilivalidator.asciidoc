@@ -9,7 +9,7 @@ Die Benutzeroberfläche des _ilivalidator_ ist anwenderfreundlich und gegenüber
 == ilivalidator-GUI
 Um das INTERLIS Validator-GUI zu starten, doppelklicken Sie einfach auf die heruntergeladene .jar-Datei. Zum Beispiel "ilivalidator-1.11.12.jar". Folgendes Fenster erscheint:
 
-image::Image-221121-033143.598.png[]
+image::ilivalidator_1_de.PNG[]
 
 Auf der Benutzeroberfläche finden wir die folgenden Felder:
 
@@ -31,7 +31,7 @@ Auf der Benutzeroberfläche finden wir die folgenden Felder:
 
 Im folgenden Beispiel möchten wir überprüfen, ob die Transfer-Datei _Auengebiete_KB1.xtf_ mit dem Modell _Auengebiete_KB1.ili_ übereinstimmt. Wir konfigurieren die Benutzeroberfläche wie folgt:
 
-image::Image-221121-041327.638.png[]
+image::ilivalidator_2_de.PNG[]
 
 Beachten Sie, dass das Feld _Model names_ leer gelassen wird, da unser Modell in der .xtf-Datei referenziert wird:
 
@@ -97,17 +97,17 @@ Wenn Fehler festgestellt werden, gibt das Log einige Details über ihre Gründe 
 
 Um eine Logdatei zu erzeugen, muss mindestens eines der Felder _Log file_ oder _Xtflog file_ ausgefüllt werden.
 
-image::Image-221121-045110.552.png[]
+image::ilivalidator_3_de.PNG[]
 
 Die Logdateien sind nach Abschluss der Validierung im angegebenen Ordner verfügbar:
 
-image::Image-221121-045223.727.png[]
+image::ilivalidator_4_de.PNG[]
 
 == Scope of data
 
 Wenn das Feld _Scope of data_ aktiviert ist, werden externe Referenzen berücksichtigt, die beispielsweise in einer xml-Datei gespeichert sind. Diese Datei muss vorhanden sein, sonst kann das Tool die Daten nicht validieren und es folgt eine entsprechende Fehlermeldung.
 
-image::Image-221121-053920.695.png[]
+image::ilivalidator_5_de.PNG[]
 
 == Optionen
 Mit dem Tool können wir über die Menüleiste auf die folgenden Optionen zugreifen:
