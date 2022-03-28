@@ -4,10 +4,10 @@ endif::[]
 
 _ilivalidator_ ist ein Programm, das die Übereinstimmung von Daten im INTERLIS-Format (.itf oder .xtf) mit einem INTERLIS-Modell (.ili) validieren kann. Es wurde wie _ili2db_ von der Firma Eisenhut Informatik AG entwickelt.
 
-Die Benutzeroberfläche vom _ilivalidator_ ist anwenderfreundlich und gegenüber der Befehlszeilen-Schnittstelle vorzuziehen. Aus diesem Grund stützen wir unsere Dokumentation ausschliesslich auf die ilivalidator-GUI.
+Die Benutzeroberfläche des_ilivalidator_ ist anwenderfreundlich und gegenüber der Befehlszeilen-Schnittstelle vorzuziehen. Aus diesem Grund stützen wir unsere Dokumentation ausschliesslich auf das ilivalidator-GUI.
 
 == ilivalidator-GUI
-Um die INTERLIS Validator-GUI zu starten, doppelklicken Sie einfach auf die heruntergeladene .jar-Datei. Zum Beispiel "ilivalidator-1.11.12.jar". Folgendes Fenster erscheint:
+Um das INTERLIS Validator-GUI zu starten, doppelklicken Sie einfach auf die heruntergeladene .jar-Datei. Zum Beispiel "ilivalidator-1.11.12.jar". Folgendes Fenster erscheint:
 
 image::Image-221121-033143.598.png[]
 
