@@ -9,7 +9,7 @@ Die Benutzeroberfläche des _ilivalidator_ ist anwenderfreundlich und gegenüber
 == ilivalidator-GUI
 Um das INTERLIS Validator-GUI zu starten, doppelklicken Sie einfach auf die heruntergeladene .jar-Datei. Zum Beispiel "ilivalidator-1.11.12.jar".
 
-Um die GUI auf Deutsch zu haben, müssen Sie den folgenden Kommando verwenden:
+Um das GUI auf Deutsch anzuzeigen, müssen Sie den folgenden Befehl verwenden:
 
 ----
 java -Duser.language=de -jar ilivalidator-1.11.12.jar
@@ -127,7 +127,7 @@ Optionen, die "(ITF)" enthalten, beziehen sich nur auf INTERLIS 1.
 Es gibt drei Optionen, die eine weniger intensive Prüfung ermöglichen:
 
 * Die aktivierte Option _Multiplizität nicht prüfen_ ermöglicht es, Fehler bezüglich der Eindeutigkeit von IDs zu ignorieren.
-* Die aktivierte Option _CONSTRAINTs nicht prüfen_ bewirkt, dass die INTERLIS-Constraints des Modells nicht geprüft werden. Beispiel: der Wert von Attribut A muss im Bereich X liegen wenn Attribut B den Wert Y hat? 
+* Die aktivierte Option _CONSTRAINTs nicht prüfen_ bewirkt, dass die INTERLIS-Constraints des Modells nicht geprüft werden. Beispiel: der Wert von Attribut A muss im Bereich X liegen, wenn Attribut B den Wert Y hat? 
 * Die aktivierte Option _AREA-Topologie nicht prüfen_ verhindert die Überprüfung der Topologie von AREA-Geometrien.
 
 
