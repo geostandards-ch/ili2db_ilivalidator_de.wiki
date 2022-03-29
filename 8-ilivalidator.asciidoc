@@ -109,18 +109,18 @@ image::ilivalidator_3_de.PNG[]
 
 Die Logdateien sind nach Abschluss der Validierung im angegebenen Ordner verfügbar:
 
-image::ilivalidator_4_de.PNG[]
+image::Image-221121-045223.727.png[]
 
 == Datenumfang vollständig
 
 Wenn das Feld _Datenumfang vollständig_ aktiviert ist, werden externe Referenzen berücksichtigt, die beispielsweise in einer xml-Datei gespeichert sind. Diese Datei muss vorhanden sein, sonst kann das Tool die Daten nicht validieren und es folgt eine entsprechende Fehlermeldung.
 
-image::ilivalidator_5_de.PNG[]
+image::ilivalidator_4_de.PNG[]
 
 == Optionen
 Mit dem Tool können wir über die Menüleiste auf die folgenden Optionen zugreifen:
 
-image::Image-221121-050604.652.png[]
+image::ilivalidator_5_de.PNG[]
 
 Optionen, die "(ITF)" enthalten, beziehen sich nur auf INTERLIS 1.
 
