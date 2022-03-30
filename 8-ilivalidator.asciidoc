@@ -26,7 +26,7 @@ Auf der Benutzeroberfläche finden wir die folgenden Felder:
 |Feld |Erklärung
 
 |Datendatei|Die zu validierende .itf- oder .xtf-Datei
-|Datenumfang vollständig|Hiermit wird angegeben, ob das Tool externe Referenzen finden soll.
+|Datenumfang vollständig|Hiermit wird angegeben, ob das Tool externe Referenzen finden soll. Zum Beispiel, ob ein Attributwert in einem XML-Katalog existiert.
 |Modellnamen|Das oder die Modelle, die zur Validierung der Daten verwendet werden sollen. Wenn dieses Feld leer gelassen wird, sucht das Tool nach den angegebenen Modellen in der Datendatei. Es sucht: im selben Ordner, im Stammordner des Tools und online.
 |Log-Datei|Falls gewünscht, kann ein Pfad angegeben werden, um eine Logdatei der Validierung zu erzeugen.
 |Xtflog-Datei|Ähnlich wie oben, aber die Logdatei wird im INTERLIS-Format (.xtf) erstellt. Die Struktur dieser INTERLIS-Datei wird hier festgelegt: https://github.com/claeis/ilivalidator/blob/master/docs/ilivalidator.rst#modell-iliverrors
