@@ -222,17 +222,16 @@ image::Image-191021-095048.987.png[]
 
 ==== Extends: smart1Inheritance und smart2Inheritance
 
-Wenn eine Klasse von einer anderen Klasse erben soll, kann mit den Optionen _smart1Inheritance_ und _smart2Inheritance_ präzisiert werden, wie die Klassen importiert werden sollen.
+Wenn eine Klasse von einer anderen Klasse erben soll, kann mit den Optionen _smart1Inheritance_ bzw. _smart2Inheritance_ präzisiert werden, wie dies geschehen sollen.
 
-Die Regeln sind wie folgt:
+Folgendes sind die vereinfacht erklärten Unterschiede zwischen den beiden Optionen:
 
- * _smart1Inheritance_: vereinfacht erklärt wird eine Klasse von jeder Elternklasse erstellt, ausser wenn es sich um eine abstrakte Klasse handelt. In diesem Fall wird/werden die Kindklasse(n) erstellt.
- * _smart2Inheritance_: vereinfacht erklärt werden nur Kindklassen erstellt, ausser wenn die Elternklasse nicht abstrakt sind.
+ * _smart1Inheritance_: Mit der Wahl der Option _smart1Inheritance_ wird von jeder Elternklasse eine Klasse erstellt, ausser wenn es sich um eine abstrakte Elternklasse handelt. In diesem Fall wird/werden die Kindklasse(n) erstellt.
+ * _smart2Inheritance_: Mit der Wahl der Option _smart2Inheritance_ werden nur Kindklassen erstellt, ausser wenn die Elternklasse nicht abstrakt sind.
 
-Die Art und Weise, wie Klassenvererbungen modelliert werden, entscheidet darüber, welche Option gewählt wird.
-Die vollständige Dokumentation diesbezüglich ist hier verfügbar: https://github.com/claeis/ili2db/blob/master/docs/ili2db.rst#vererbung
+Die Art und Weise, wie die Vererbung modelliert und entsprechend in der Modelldatei beschrieben wurde, entscheidet darüber, welche Option gewählt wird. Die vollständige Dokumentation diesbezüglich ist hier einsehbar: https://github.com/claeis/ili2db/blob/master/docs/ili2db.rst#vererbung
 
-In unserem Beispiel, kann _smart1Inheritance_ verwendet werden:
+In unserem Beispiel kann _smart1Inheritance_ verwendet werden:
 
 ----
 java -jar ili2gpkg.jar --schemaimport --smart1Inheritance --dbfile Level2_smart1I.gpkg Auengebiete_KB2.ili
@@ -248,8 +247,8 @@ Die Klasse _BasisObjekt_ ist abstrakt. _Auengebiet_KB2_ erbt von der Klasse _Bas
 image::Image-271021-034922.435.png[]|
 
 
-Das Tool erstellt keine eigenständige Tabelle der Klasse _BasisObjekt_, weil diese abstract ist. Hingegen werden die Attribute von _BasisObjekt_ von der Klasse _Auengebiet_KB2_ übernommen. 
-Eine Tabelle der übergeordneten Klasse wird somit nur angelegt, wenn diese nicht abstrakt ist.
+Das Tool erstellt keine eigenständige Tabelle der Klasse _BasisObjekt_, weil diese abstrakt ist. Hingegen werden in der Klasse _Auengebiet_KB2_ die Attribute von _BasisObjekt_ übernommen. 
+Hier zeigt sich, dass eine Tabelle einer übergeordneten Klasse nur angelegt wird, wenn diese nicht abstrakt ist.
 
 image::schema_extend_1.PNG[]
 
