@@ -43,7 +43,7 @@ Die _ili2db_ Tools haben drei Hauptfunktionen:
 
  * die Erstellung eines Datenbankschemas (Schema_Import)
  * der Import in die Datenbank und
- * der Export aus der Datenbank.
+ * der INTERLIS-Export aus der Datenbank.
 
 === Schemaimport in die Datenbank
 
