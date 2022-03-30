@@ -20,9 +20,9 @@ In gewissen Datensätzen gibt es auch noch eine oder mehrere Kataloge-Dateien (*
 Für die Anwendung dieses Handbuches wird das grundlegende Verständnis von INTERLIS vorausgesetzt. Weitere Informationen finden sich auf der Website von INTERLIS im Bereich https://www.interlis.ch/dokumentation/interlis-2[Dokumentation].
 
 == INTERLIS 2, eine objektorientierte Sprache
-Da INTERLIS 2 eine objektorientierte Sprache ist, können Objekte bzw. Modelle nicht nur importiert werden sondern durch Vererbung auch erweitert werden.
+Da INTERLIS 2 eine objektorientierte Datenbeschreibungssprache bzw. ein objektorientiertes Transferformat ist, ergeben sich folgende besonders hervorzuhebende Vorteile:
 
- * Modelle können importiert werden («IMPORTS»). Mit diesem Import können Objekte, die in einem anderen Modell definiert sind, importiert und gebraucht werden.
- * Objekte können auch erweitert werden («EXTENDS»). Mit der Erweiterung eines Objektes ist es möglich Eigenschaften zu erben, die in einem anderen Objekt definiert wurden. So kann zum Beispiel eine Klasse Attribute erben, die in einer anderen Klasse definiert wurden.
+ * Modell-Import («IMPORTS»): Mit dem Modell-Import können Objekte, die in einem anderen Modell definiert sind, importiert und gebraucht werden.
+ * Objekte-Erweiterung («EXTENDS»): Durch die Objekt-Erweiterung ist es möglich Eigenschaften zu erben, die für ein anderes Objekt definiert wurden. So kann zum Beispiel eine Klasse Attribute erben, die in einer anderen Klasse definiert wurden.
 
-Dies bedeutet, dass eine 1:1-Übersetzung zwischen einem INTERLIS-Modell und einem relationalen Schema nicht immer möglich ist.
+Als allfälliger Nachteil des objektorientierten Ansatzes von INTERLIS ist zu erwähnen, dass eine 1:1-Übersetzung eines relationalen Schemas in ein INTERLIS-Modell (und vice-versa) nicht immer möglich ist.
