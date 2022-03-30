@@ -21,4 +21,4 @@ In der folgenden Tabelle sind die wichtigsten Besonderheiten dieser Modelle aufg
 
 |=========================================================
 
-Die Daten werden unter diesem Link zur Verfügung gestellt: https://github.com/geostandardsch/rezepte/
+Die Daten werden unter diesem Link zur Verfügung gestellt: https://github.com/geostandards-ch/ili2db_ilivalidator_de/
