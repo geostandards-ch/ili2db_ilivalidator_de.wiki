@@ -131,6 +131,6 @@ Es gibt drei Optionen, die eine weniger intensive Prüfung ermöglichen:
 * Die aktivierte Option _AREA-Topologie nicht prüfen_ verhindert die Überprüfung der Topologie von AREA-Geometrien.
 
 
-Die anderen sind komplex und würden den Rahmen dieser Dokumentation überschreiten. Für weitere Informationen sollte man sich an den Hersteller des Tools wenden:
+Die anderen im Tool verfügbaren Optionen sind komplexer und würden den Rahmen dieser Dokumentation überschreiten. Für weitere Informationen sollte man sich an die offizielle Dokumentation des Tools wenden:
 
 https://github.com/claeis/ilivalidator/blob/master/docs/ilivalidator.rst[ilivalidator-Dokumentation]
