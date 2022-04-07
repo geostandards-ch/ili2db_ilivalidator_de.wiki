@@ -107,8 +107,8 @@ Die Herkunft dieser neuen Tabellen wird hier erklärt:
 |localisedtext| Struktur Element in _LocalisationCH_V1_
 |typ_catalogue| Klasse definiert im Model _Auengebiete_Codelisten_V1_1_, erweitert  _CatalogueObjects_V1.Catalogues.Item_
 |typ_catref| Klasse definiert im Model _Auengebiete_Codelisten_V1_1_, referenziert  _typ_catalogue_
-|multilingualmtext|Benutzt im Objekt _BasisObjekt.Mutationsgrund_. Im _LocalisationCH_V1_ definiert.
-|localisedMText|Ist benutzt im _multilingualmtext_, wie im _LocalisationCH_V1_ definiert.
+|multilingualmtext|Benutzt im Objekt _BasisObjekt.Mutationsgrund_. Im Modell _LocalisationCH_V1_ definiert.
+|localisedMText|Ist benutzt im _multilingualmtext_. Im Modell _LocalisationCH_V1_ definiert.
 |polygonstructure|Struktur ist definiert im Model _Auengebiete_KB2_, ist basiert auf polygon von Model _GeometryCHLV95_V1_
 |amultipolygon|Diese Tabelle repräsentiert ein Multipolygon. Sie ist ein Zwischending zwischen der Tabelle _polygonstructure_ und _auengebiet_teilobjekt_kb2_.
 
