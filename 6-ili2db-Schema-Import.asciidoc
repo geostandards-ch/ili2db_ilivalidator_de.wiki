@@ -110,7 +110,7 @@ Die Herkunft dieser neuen Tabellen wird hier erklärt:
 |multilingualmtext|Benutzt im Objekt _BasisObjekt.Mutationsgrund_. Im Modell _LocalisationCH_V1_ definiert.
 |localisedMText|Ist benutzt im _multilingualmtext_. Im Modell _LocalisationCH_V1_ definiert.
 |polygonstructure|Struktur ist definiert im Model _Auengebiete_KB2_, ist basiert auf _polygon_ von Model _GeometryCHLV95_V1_
-|amultipolygon|Diese Tabelle repräsentiert ein Multipolygon. Sie ist ein Zwischending zwischen der Tabelle _polygonstructure_ und _auengebiet_teilobjekt_kb2_.
+|amultipolygon|Diese Tabelle repräsentiert ein _Multipolygon_. Sie ist ein Zwischending zwischen der Tabelle _polygonstructure_ und _auengebiet_teilobjekt_kb2_.
 
 |=========================================================
 
