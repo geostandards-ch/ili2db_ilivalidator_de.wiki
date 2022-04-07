@@ -67,7 +67,7 @@ java -jar ili2pg.jar --schemaimport --dbdatabase <dbName> --dbusr <User> --dbpwd
 
 == Komplexer Import
 
-Unter einem komplexen Import verstehen wir hier, wenn nicht nur Tabellen importiert werden müssen, sondern auch weitere INTERLIS-Elemente wie Domainen, Strukturen, Beziehungen etc. Der Import erfolgt auf ähnliche Weise wie beim einfachen Beispiel (siehe oben). Dies ist immer noch der einfachste Weg, ein Schema zu importieren, aber das Schema ist komplexer.
+Unter einem komplexen Import verstehen wir hier, wenn nicht nur Tabellen importiert werden müssen, sondern auch weitere INTERLIS-Elemente wie Domainen, Strukturen, Beziehungen etc. Der Import erfolgt auf ähnliche Weise wie beim einfachen Beispiel (siehe oben). Zuerst ist es immer noch der einfachste Weg, ein Schema zu importieren (ohne Parameter), aber das Schema ist komplexer.
 
 *Konkretes Beispiel: öffnen Sie wenn nötig die Kommandozeile und passen Sie die Pfade im folgenden Code an. In diesem Kapitel wird das Modell ili Level 2 verwendet:*
 ----
