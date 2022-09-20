@@ -101,6 +101,8 @@ Ein obligatorisches Attribut kann nicht leer gelassen werden.
 
 Wenn Fehler festgestellt werden, gibt das Log einige Details über ihre Gründe und ihren Standort an.
 
+Der folgende Link enthält weitere Informationen über die Art der Fehler, die auftreten können: https://github.com/claeis/ilivalidator/blob/master/docs/ilivalidator.rst#hinweise-zu-fehlermeldungen
+
 == Log File
 
 Um eine Logdatei zu erzeugen, muss mindestens eines der Felder _Log-Datei_ oder _Xtflog-Datei_ ausgefüllt werden.
@@ -110,6 +112,64 @@ image::ilivalidator_3_de.PNG[]
 Die Logdateien sind nach Abschluss der Validierung im angegebenen Ordner verfügbar:
 
 image::Image-221121-045223.727.png[]
+
+== Fichier de configuration
+
+Im Feld _Configuration file_ können Sie eine Konfigurationsdatei definieren, die eine Beschreibung der spezifischen Kontrollen enthält, die bei bestimmten Elementen der Vorlage durchgeführt oder nicht durchgeführt werden sollen.
+
+Nehmen wir als Beispiel die Vorlage _Auengebiete_KB1.xtf_, in die zwei Fehler eingebaut wurden:
+
+* Das Attribut _ObjNummer_, das in der Vorlage obligatorisch ist, wird für ein Objekt auf NULL gefüllt:
+
+image::ilivalidator_6.PNG[]
+
+* Das Attribut _Inkraftsetzungsdatum_, das vom Typ XMLDate ist, wird durch einen ungültigen Wert _leer_ ersetzt:
+
+image::ilivalidator_7.PNG[]
+
+Mit diesen Ergänzungen bringt das Tool _iliValidator_ logischerweise die folgenden Fehler hervor:
+
+image::ilivalidator_8.PNG[]
+
+Wir werden nun eine Konfigurationsdatei verwenden, in der wir zwei Ausnahmen definieren, damit diese Fehler nur als _Warning_ ausgegeben werden:
+
+* Für das Attribut _ObjNummer_, multiplicity = _warning_: Fehler bei der Multiplizitätsprüfung für dieses Attribut werden als Warnung ausgegeben.
+* Auf dem Attribut _Inkraftsetzungsdatum_, type= _warning_: Wenn ein Attributwert nicht dem Typ des Attributs entspricht, wird der Fehler als Warnung ausgegeben.
+
+Wenn Sie _warning_ durch _off_ ersetzen, würden diese Fehler im Logfile gar nicht erst ausgegeben werden.
+
+Die Konfigurationsdatei (TOML-Format) ist eine Textdatei mit der Erweiterung _.ini_. In unserem Beispiel ist ihr Inhalt wie folgt :
+
+----
+["PARAMETER"]
+# Globale Validator Einstellungen
+# Validierung generell ausschalten
+# on/off
+validation="on"
+
+["Auengebiete_KB1.Auengebiete_KB.Auengebiet_KB1.ObjNummer"]
+# Multiplizitaetpruefung ein/ausschalten bzw. nur als Hinweis.
+# z.B. ob bei MANDATORY ein Wert vorhanden ist, oder nicht bzw.
+# bei BAG/LIST ob die entsprechende Anzahl Strukturelemente vorhanden ist
+# on/warning/off
+multiplicity="warning"
+
+["Auengebiete_KB1.Auengebiete_KB.Auengebiet_KB1.Inkraftsetzungsdatum"]
+# Datentyppruefung ein/ausschalten bzw. nur als Hinweis.
+# z.B. ob eine Zahlenwert innerhalb des Bereichs ist, oder ein 
+# Aufzaehlwert dem Modell entspricht oder die Flaechen eine
+# Gebietseinteilung sind usw.
+# on/warning/off
+type="warning"
+----
+
+
+Wenn man das Werkzeug _iliValidator_ erneut verwendet, aber den Parameter _Configuration file_ setzt, funktioniert die Validierung fehlerfrei :
+
+image::ilivalidator_9_de.PNG[]
+
+
+image::ilivalidator_10.PNG[]
 
 == Datenumfang vollständig
 
