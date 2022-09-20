@@ -113,7 +113,7 @@ Die Logdateien sind nach Abschluss der Validierung im angegebenen Ordner verfüg
 
 image::Image-221121-045223.727.png[]
 
-== Fichier de configuration
+== Konfigurationsdatei
 
 Im Feld _Configuration file_ können Sie eine Konfigurationsdatei definieren, die eine Beschreibung der spezifischen Kontrollen enthält, die bei bestimmten Elementen der Vorlage durchgeführt oder nicht durchgeführt werden sollen.
 
