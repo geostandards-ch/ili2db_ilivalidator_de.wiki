@@ -115,7 +115,7 @@ image::Image-221121-045223.727.png[]
 
 == Konfigurationsdatei
 
-Im Feld _Configuration file_ können Sie eine Konfigurationsdatei definieren, die eine Beschreibung der spezifischen Kontrollen enthält, die bei bestimmten Elementen der Vorlage durchgeführt oder nicht durchgeführt werden sollen.
+Im Feld _Konfigurationsdatei_ können Sie eine Konfigurationsdatei definieren, die eine Beschreibung der spezifischen Kontrollen enthält, die bei bestimmten Elementen der Vorlage durchgeführt oder nicht durchgeführt werden sollen.
 
 Nehmen wir als Beispiel die Vorlage _Auengebiete_KB1.xtf_, in die zwei Fehler eingebaut wurden:
 
@@ -164,7 +164,7 @@ type="warning"
 ----
 
 
-Wenn man das Werkzeug _iliValidator_ erneut verwendet, aber den Parameter _Configuration file_ setzt, funktioniert die Validierung fehlerfrei :
+Wenn man das Werkzeug _iliValidator_ erneut verwendet, aber den Parameter _Konfigurationsdatei_ setzt, funktioniert die Validierung fehlerfrei :
 
 image::ilivalidator_9_de.PNG[]
 
